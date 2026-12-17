@@ -38,12 +38,15 @@ import {
   ProjectTextRow,
 } from 'layouts/Project';
 import dynamic from 'next/dynamic';
+import { webglOnly } from 'utils/webgl';
 import { Fragment } from 'react';
 import { media } from 'utils/style';
 import styles from './VolkiharKnight.module.css';
 
-const Carousel = dynamic(() => import('components/Carousel').then(mod => mod.Carousel));
-const Armor = dynamic(() => import('./Armor').then(mod => mod.Armor));
+const Carousel = dynamic(
+  webglOnly(() => import('components/Carousel').then(mod => mod.Carousel))
+);
+const Armor = dynamic(webglOnly(() => import('./Armor').then(mod => mod.Armor)));
 
 const title = 'Volkihar Knight';
 const description =

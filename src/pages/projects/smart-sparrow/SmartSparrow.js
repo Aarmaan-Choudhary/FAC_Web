@@ -71,12 +71,23 @@ import {
   ProjectTextRow,
 } from 'layouts/Project';
 import dynamic from 'next/dynamic';
+import { webglOnly } from 'utils/webgl';
 import { Fragment, useMemo } from 'react';
 import { media } from 'utils/style';
 import styles from './SmartSparrow.module.css';
 
-const Earth = dynamic(() => import('./Earth').then(mod => mod.Earth));
-const EarthSection = dynamic(() => import('./Earth').then(mod => mod.EarthSection));
+const Earth = dynamic(
+  webglOnly(
+    () => import('./Earth').then(mod => mod.Earth),
+    ({ children, className }) => <div className={className}>{children}</div>
+  )
+);
+const EarthSection = dynamic(
+  webglOnly(
+    () => import('./Earth').then(mod => mod.EarthSection),
+    ({ children, className }) => <div className={className}>{children}</div>
+  )
+);
 
 const title = 'Quant Web';
 const title1 = 'Quant Forecast';

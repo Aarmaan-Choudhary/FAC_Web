@@ -9,14 +9,17 @@ import { VisuallyHidden } from 'components/VisuallyHidden';
 import { AnimatePresence } from 'framer-motion';
 import { useInterval, usePrevious, useScrollToHash } from 'hooks';
 import dynamic from 'next/dynamic';
+import { webglOnly } from 'utils/webgl';
 import RouterLink from 'next/link';
 import { Fragment, useEffect, useState } from 'react';
 import { cssProps } from 'utils/style';
 import styles from './Intro.module.css';
 import SocialMenu from '../../components/Navbar/socialMenu';
 
-const DisplacementSphere = dynamic(() =>
-  import('layouts/Home/DisplacementSphere').then(mod => mod.DisplacementSphere)
+const DisplacementSphere = dynamic(
+  webglOnly(() =>
+    import('layouts/Home/DisplacementSphere').then(mod => mod.DisplacementSphere)
+  )
 );
 
 export function Intro({ id, sectionRef, disciplines, scrollIndicatorHidden, ...rest }) {
