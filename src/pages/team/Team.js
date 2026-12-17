@@ -31,6 +31,10 @@ import coordAarmaan from 'assets/coord_aarmaan_choudhary.jpg';
 import coordArchit from 'assets/coord_archit_rahalkar.jpg';
 import coordKritin from 'assets/coord_kritin_khowala.jpg';
 import coordSthit from 'assets/coord_sthit_pragye.jpg';
+import y23Harshvardhan from 'assets/y23_harshvardhan_gaur.jpg';
+import y23Pallav from 'assets/y23_pallav_rastogi.jpg';
+import y23Anurag from 'assets/y23_anurag_thakur.jpg';
+import y23Keshav from 'assets/y23_keshav_bansal.jpg';
 
 import y21_a from 'assets/y21_a.jpg';
 import y21_b from 'assets/y21_b.jpg';
@@ -90,6 +94,13 @@ const coordinatorImages = [
   { src: coordArchit, alt: 'Archit Rahalkar', name: 'Archit Rahalkar' },
   { src: coordKritin, alt: 'Kritin Khowala', name: 'Kritin Khowala' },
   { src: coordSthit, alt: 'Sthit Pragye', name: 'Sthit Pragye' },
+];
+
+const y23Images = [
+  { src: y23Harshvardhan, alt: 'Harshvardhan Gaur', name: 'Harshvardhan Gaur' },
+  { src: y23Pallav, alt: 'Pallav Rastogi', name: 'Pallav Rastogi' },
+  { src: y23Anurag, alt: 'Anurag Thakur', name: 'Anurag Thakur' },
+  { src: y23Keshav, alt: 'Keshav Bansal', name: 'Keshav Bansal' },
 ];
 
 const y22Images = [
@@ -387,6 +398,26 @@ export const Team = () => {
         ))}
       </div>
 
+      <Heading className={styles.heading} data-visible={0} level={4} id={0}>
+        <DecoderText text="Y23 Coordinators" start={1} delay={500} />
+      </Heading>
+      <div className={styles.secretariesContainer}>
+        {y23Images.map((image, index) => (
+          <div key={index}>
+            <Image
+              key={index}
+              reveal
+              delay={100}
+              placeholder={image.src}
+              srcSet={[image.src]}
+              sizes="40vw, 480px"
+              alt={image.alt}
+              className={styles.image}
+            />
+            <p className={styles.imageName}>{image.name}</p>
+          </div>
+        ))}
+      </div>
       <Heading className={styles.heading} data-visible={0} level={4} id={0}>
         <DecoderText text="Y22 Coordinators" start={1} delay={500} />
       </Heading>
