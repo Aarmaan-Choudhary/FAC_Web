@@ -20,6 +20,7 @@ import researchTexture from 'assets/research/fabl-laptop.jpg';
 import sprTextureLarge from 'assets/spr-lesson-builder-dark-large.jpg';
 import sprTexturePlaceholder from 'assets/spr-lesson-builder-dark-placeholder.jpg';
 import sprTexture from 'assets/spr-lesson-builder-dark.jpg';
+import achievementTexture from 'assets/achievement_interiit_15.jpg';
 import { Footer } from 'components/Footer';
 import { Meta } from 'components/Meta';
 import { Intro } from 'layouts/Home/Intro';
@@ -46,9 +47,10 @@ export const Home = () => {
   const details = useRef();
   const projectFour = useRef();
   const research = useRef();
+  const achievements = useRef();
 
   useEffect(() => {
-    const sections = [intro, projectOne, projectTwo, projectThree, research, projectFour, details];
+    const sections = [intro, projectOne, projectTwo, projectThree, research, achievements, projectFour, details];
 
     const sectionObserver = new IntersectionObserver(
       (entries, observer) => {
@@ -192,11 +194,30 @@ export const Home = () => {
         }}
       />
       <ProjectSummary
+        id="achievements"
+        sectionRef={achievements}
+        visible={visibleSections.includes(achievements.current)}
+        index={5}
+        title="Achievements"
+        description="Gold at Inter IIT Tech Meet 15.0, medals at 11.0, 13.0 and 14.0, and podium finishes in national and global finance competitions."
+        buttonText="See our achievements"
+        buttonLink="/achievements/"
+        model={{
+          type: 'laptop',
+          alt: 'The IIT Kanpur team at Inter IIT Tech Meet 15.0 in Guwahati',
+          textures: [
+            {
+              srcSet: [achievementTexture, achievementTexture],
+              placeholder: achievementTexture,
+            },
+          ],
+        }}
+      />
+      <ProjectSummary
         id="project-4"
-        alternate
         sectionRef={projectFour}
         visible={visibleSections.includes(projectFour.current)}
-        index={5}
+        index={6}
         title="Team"
         description="Meet the Finance and Analytics Club Team 2026"
         buttonText="View Team"

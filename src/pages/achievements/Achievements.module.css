@@ -1,0 +1,134 @@
+.section {
+  padding-bottom: var(--space5XL);
+}
+
+.groupHeading {
+  margin-bottom: var(--spaceXL);
+
+  &:not(:first-child) {
+    margin-top: var(--space4XL);
+  }
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space2XL);
+}
+
+.card {
+  display: grid;
+  border: 1px solid rgb(var(--rgbText) / 0.12);
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgb(var(--rgbBackgroundLight) / 0.6);
+
+  &[data-image='true'] {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  @media (--mediaTablet) {
+    &[data-image='true'] {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.photo {
+  margin: var(--spaceL);
+  border-radius: 4px;
+  overflow: hidden;
+
+  @media (--mediaTablet) {
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+.body {
+  padding: var(--spaceXL);
+
+  @media (--mediaMobile) {
+    padding: var(--spaceXL) var(--spaceL);
+  }
+}
+
+.eyebrow {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.badge {
+  --badge: var(--rgbAccent);
+
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spaceS);
+  margin: var(--spaceM) 0;
+  padding: var(--spaceXS) var(--spaceM);
+  border: 1px solid rgb(var(--badge) / 0.6);
+  border-radius: 999px;
+  color: rgb(var(--badge));
+  font-size: var(--fontSizeBodyS);
+  font-weight: var(--fontWeightMedium);
+
+  &::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgb(var(--badge));
+  }
+
+  &[data-result='gold'] {
+    --badge: 245 197 66;
+  }
+
+  &[data-result='silver'] {
+    --badge: 201 209 217;
+  }
+
+  &[data-result='bronze'] {
+    --badge: 217 142 85;
+  }
+}
+
+/* darker medal colours so the text stays readable on the light theme */
+:global([data-theme='light']) .badge {
+  &[data-result='gold'] {
+    --badge: 138 99 0;
+  }
+
+  &[data-result='silver'] {
+    --badge: 88 97 107;
+  }
+
+  &[data-result='bronze'] {
+    --badge: 143 77 26;
+  }
+}
+
+.where,
+.text,
+.team {
+  margin-top: var(--spaceS);
+}
+
+.team {
+  margin-top: var(--spaceM);
+  color: var(--colorTextTitle);
+}
+
+.grid {
+  composes: list;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spaceXL);
+
+  @media (--mediaTablet) {
+    grid-template-columns: 1fr;
+  }
+}

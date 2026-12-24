@@ -114,20 +114,6 @@ export const projects = [
       },
     ],
   },
-  {
-    slug: 'inter-iit-intraday-trading-engine',
-    title: 'Intraday Trading Engine',
-    period: 'Oct – Dec 2025',
-    type: 'Algorithmic trading',
-    award: 'Bronze medal, Inter IIT Tech Meet 14.0',
-    summary:
-      'An intraday trading engine built for the Ebullient Securities problem statement, combining a DRA-GAN-MLP model for directional forecasts with regime switching and position sizing to keep drawdowns low.',
-    highlights: [
-      'Calmar ratio of 10.35 with a 21.77% annualised return on EBX',
-      'Calmar ratio of 3.95 with a 22.34% annualised return on EBY',
-    ],
-    tags: ['DRA-GAN-MLP', 'Regime switching', 'Position sizing'],
-  },
 ];
 
 /** Projects from previous tenures, described in full on /projects/smart-sparrow/. */

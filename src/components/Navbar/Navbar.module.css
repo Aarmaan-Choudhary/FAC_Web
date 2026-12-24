@@ -103,6 +103,14 @@
   color: #08e4fc;
 }
 
+/* the vertical menu has to fit every item on short laptop screens */
+@media (max-height: 860px) {
+  .navLink {
+    padding: var(--spaceM) 10px;
+    font-size: calc((14 / 16) * 1rem);
+  }
+}
+
 /* .navIcons {
   display: flex;
   flex-direction: column;

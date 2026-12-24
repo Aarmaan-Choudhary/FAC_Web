@@ -25,10 +25,13 @@ export const navLinks = [
     pathname: '/research',
   },
   {
+    label: 'Achievements',
+    pathname: '/achievements',
+  },
+  {
     label: 'Team',
     pathname: '/#project-4',
   },
-
 ];
 
 export const socialLinks = [
