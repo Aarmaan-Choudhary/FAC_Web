@@ -10,9 +10,9 @@ import mobileTexture2 from 'assets/mobile2.jpg';
 import mobileTextureLarge from 'assets/mobile.jpg';
 import mobileTexturePlaceholder from 'assets/mobile.jpg';
 import mobileTexture from 'assets/mobile.jpg';
-import sliceTextureLarge from 'assets/team.jpeg';
-import sliceTexturePlaceholder from 'assets/team.jpeg';
-import sliceTexture from 'assets/team.jpeg';
+import sliceTextureLarge from 'assets/team_2026.jpg';
+import sliceTexturePlaceholder from 'assets/team_2026.jpg';
+import sliceTexture from 'assets/team_2026.jpg';
 import quantForecastTexture from 'assets/QuantForecast.jpg';
 import researchTextureLarge from 'assets/research/fabl-laptop-large.jpg';
 import researchTexturePlaceholder from 'assets/research/fabl-laptop-placeholder.jpg';
@@ -203,7 +203,7 @@ export const Home = () => {
         buttonLink="/team/"
         model={{
           type: 'laptop',
-          alt: 'Annotating a biomedical image in the Slice app',
+          alt: 'Finance and Analytics Club IIT Kanpur team group photo, 2026',
           textures: [
             {
               srcSet: [sliceTexture, sliceTextureLarge],
