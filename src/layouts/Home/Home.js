@@ -198,7 +198,7 @@ export const Home = () => {
         visible={visibleSections.includes(projectFour.current)}
         index={5}
         title="Team"
-        description="Meet the Finance and Analytics Club Team 2024"
+        description="Meet the Finance and Analytics Club Team 2026"
         buttonText="View Team"
         buttonLink="/team/"
         model={{
