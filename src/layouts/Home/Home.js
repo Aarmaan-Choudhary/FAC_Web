@@ -110,7 +110,7 @@ export const Home = () => {
         title="Projects"
         description="We engage in projects that integrate technical and fundamental analysis with advanced methodologies and tools "
         buttonText="View projects"
-        buttonLink="/projects/smart-sparrow"
+        buttonLink="/projects/"
         model={{
           type: 'phone',
           alt: 'App login screen',
