@@ -17,16 +17,6 @@ export const interIIT = [
     label: 'Gold medal',
     title: 'IMC high-prep problem statement',
     text: 'A bot that runs a trading desk on its own: it prices client requests, hedges the risk on an exchange and manages inventory across nine increasingly hard rounds. The team topped rounds 6 and 7 and won gold among 23 IITs.',
-    team: [
-      'Aarmaan Choudhary',
-      'Aditya Sai Vemparala',
-      'Arihant Satpathy',
-      'Aryaman Singh',
-      'Bhavya Goel',
-      'Krish Shah',
-      'Kritin Khowala',
-      'Suuvann Aroraa',
-    ],
     image: interIIT15,
     imageAlt:
       'The IIT Kanpur team behind the Inter IIT Tech Meet 15th edition sign at IIT Guwahati',
