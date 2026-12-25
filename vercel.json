@@ -1,0 +1,54 @@
+{
+  "redirects": [
+    {
+      "source": "/uses",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/uses/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/smart-sparrow",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/smart-sparrow/",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/slice",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/slice/",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/resources",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/resources/",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/volkihar-knight",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/volkihar-knight/",
+      "destination": "/projects/",
+      "permanent": true
+    }
+  ]
+}

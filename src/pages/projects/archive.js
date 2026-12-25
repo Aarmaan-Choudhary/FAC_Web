@@ -116,34 +116,34 @@ export const projects = [
   },
 ];
 
-/** Projects from previous tenures, described in full on /projects/smart-sparrow/. */
+/** Projects from previous tenures. */
 export const earlierProjects = [
   {
     title: 'Quant Web',
-    text: 'A Django backtesting engine for testing trading strategies on historical and live data.',
+    text: 'A backtesting engine for Python trading strategies, with a Django platform to test them on historical and real-time market data. Users could adjust risk settings as they went, or build a strategy of their own.',
   },
   {
     title: 'Quant Forecast',
-    text: 'Stock and IPO forecasting that combines market data with sentiment analysis.',
+    text: 'Predictive models that combine market data with sentiment analysis from natural language processing, applied to IPO predictions and stock price forecasting.',
   },
   {
     title: 'Algorisk Insights',
-    text: 'Algorithmic strategies built on technical analysis, hedging and risk management.',
+    text: 'Algorithmic trading strategies built on technical analysis and risk management, using hedging to reduce exposure, with backtesting and automation across different instruments.',
   },
   {
     title: 'Defi Unchanged',
-    text: 'Smart contracts and a simulated stablecoin written in Solidity.',
+    text: 'An exploration of blockchain and decentralised finance, in which members wrote and tested smart contracts in Solidity and simulated a stablecoin.',
   },
   {
     title: 'Intelli Invest',
-    text: 'A web tool that predicts trades and builds optimal portfolios.',
+    text: 'A web tool that predicts trades from statistical tests, technical indicators and machine learning, then builds an optimal portfolio from a chosen set of stocks.',
   },
   {
     title: 'Deciphering Decisions',
-    text: 'Behavioural finance and game theory applied to trading decisions.',
+    text: 'Behavioural finance, game theory and cognitive biases, studied to understand what drives trading decisions and to build that insight into strategies.',
   },
   {
     title: 'Market Insights',
-    text: 'Trading theory across asset classes, practised on virtual accounts.',
+    text: 'The theory behind trading stocks, derivatives, forex and crypto, put into practice by each participant on a virtual trading account.',
   },
 ];

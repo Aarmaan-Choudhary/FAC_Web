@@ -32,6 +32,10 @@ export const navLinks = [
     label: 'Team',
     pathname: '/#project-4',
   },
+  {
+    label: 'Partner',
+    pathname: '/partner',
+  },
 ];
 
 export const socialLinks = [
@@ -47,7 +51,7 @@ export const socialLinks = [
   },
   {
     label: 'LinkedIn',
-    url: 'https://www.linkedin.com/company/finance-and-analytics-club/mycompany/',
+    url: 'https://www.linkedin.com/company/finance-and-analytics-club/',
     icon: 'linkedin',
   },
   {

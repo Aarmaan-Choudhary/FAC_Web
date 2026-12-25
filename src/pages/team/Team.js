@@ -2,6 +2,7 @@ import { Button } from 'components/Button';
 import { DecoderText } from 'components/DecoderText';
 import { Divider } from 'components/Divider';
 import { Footer } from 'components/Footer';
+import { Fragment } from 'react';
 import { Heading } from 'components/Heading';
 import { Icon } from 'components/Icon';
 
@@ -219,6 +220,7 @@ export const Team = () => {
   };
 
   return (
+    <Fragment>
     <Section className={styles.contact}>
       <Meta
         title="Our Team"
@@ -499,6 +501,8 @@ export const Team = () => {
         ))}
       </div> */}
     </Section>
+    <Footer />
+    </Fragment>
   );
 };
 

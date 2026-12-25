@@ -17,50 +17,25 @@ const ProfileText = ({ visible, titleId }) => (
     <Heading className={styles.title} data-visible={visible} level={3} id={titleId}>
       <DecoderText text="About Us" start={visible} delay={500} />
     </Heading>
-    {/* <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I’m Hamish, currently I live in Sydney working as a senior product designer at{' '}
-      <Link href="https://www.qwilr.com">Qwilr</Link>. My projects include UX design, UI
-      animations, and icon illustration. Being comfortable with code allows me to rapidly
-      prototype and validate experiences. If you’re interested in the tools and software I
-      use check out my <Link href="/uses">uses page</Link>.
-    </Text>
-    <Text className={styles.description} data-visible={visible} size="l" as="p">
-      In my spare time I like to practice Brazilian Jiu Jitsu, play video games, and{' '}
-      <Link href="/projects/volkihar-knight">make mods</Link>. I’m always down for hearing
-      about new projects, so feel free to drop me a line.
-    </Text> */}
     <Text>
-      {/* Finance and Analytics Club Club aims to spread financial literacy amongst the campus
-      community & aspires to make everyone adept in handling Personal Finances. We work at
-      the merger of finance and analytics applying analytical understandings and tools in
-      the areas of finance and economics. In the era of digitalization, rapid growth
-      opportunities in fintech industries have sprung. Triumphing for these opportunities
-      requires relevant skills and domain knowledge, which ranges from understanding basic
-      financial statements to capital markets, Corporate Finance, Econometrics, art of
-      investing, building trading ideas, strategies and FAC (IITK) feels humbled in
-      covering these. */}
-      Finance and Analytics Club at IITK aims to spread financial literacy amongst the
-      campus community & aspires to make everyone adept in handling Personal Finances. We
-      work at the merger of finance and analytics applying analytical understandings and
-      tools in the areas of finance and economics to tackle real-world challenges. Our
-      approaches integrate a blend of advanced algorithmic trading, statistical modeling,
-      financial investment strategies, data analytics,e.t.c
+      The Finance and Analytics Club at IIT Kanpur aims to spread financial literacy
+      across the campus and help everyone manage their personal finances with confidence.
+      We work where finance meets analytics, using data and economics to tackle real-world
+      problems. Our work spans algorithmic trading, statistical modelling, investment
+      strategy and data analytics.
     </Text>
     <br />
     <br />
     <Text>
-      In collaboration with industry leaders, we offer training sessions, networking
-      opportunities, and workshops to bridge the gap between academics and the
-      professional world. By fostering a passionate network of students and faculty, we
-      strive to create an environment where learning, innovation, and practical experience
-      in finance and analytics thrive.
+      With partners from industry, we run training sessions, networking opportunities and
+      workshops that bridge the gap between academics and the professional world, building
+      a community of students and faculty who learn by doing.
     </Text>
     <br />
     <br />
     <Text>
-      FAC IITK timetable is circumscribed with engaging activities throughout the year
-      including lectures, presentations, summer projects, assignments, workshops, seminars
-      on certifications, guest speakers & Q&A sessions.
+      Through the year we host lectures, discussions, summer projects, certified
+      workshops, competitions, and guest talks with Q&A sessions.
     </Text>
     <br />
     <br />

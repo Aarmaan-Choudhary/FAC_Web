@@ -17,7 +17,7 @@ function isFileLink(href) {
 }
 
 export const Button = forwardRef(({ href, ...rest }, ref) => {
-  if (isExternalLink(href) || isFileLink(href) || !href) {
+  if (isExternalLink(href) || isFileLink(href) || href?.startsWith('mailto:') || !href) {
     return <ButtonContent href={href} ref={ref} {...rest} />;
   }
 

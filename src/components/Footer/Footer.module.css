@@ -1,10 +1,7 @@
 .footer {
-  --lineHeightBody: 1.1;
-
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: center;
+  display: grid;
+  justify-items: center;
+  gap: var(--spaceL);
   width: 100vw;
   padding: var(--space3XL) var(--spaceL);
   z-index: var(--zIndex2);
@@ -12,11 +9,37 @@
   color: var(--colorTextLight);
 }
 
-.link {
-  display: inline-flex;
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spaceS) var(--spaceXL);
 }
 
-.date {
-  padding-right: var(--spaceXS);
-  display: inline-flex;
+.social {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: var(--spaceS);
+}
+
+.socialLink {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--colorTextLight);
+  transition: color var(--durationS) ease;
+
+  &:hover,
+  &:focus-visible {
+    color: rgb(var(--rgbAccent));
+  }
+
+  & svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+  }
 }

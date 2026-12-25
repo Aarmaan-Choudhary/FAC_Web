@@ -104,10 +104,16 @@
 }
 
 /* the vertical menu has to fit every item on short laptop screens */
-@media (max-height: 860px) {
+@media (max-height: 940px) {
   .navLink {
     padding: var(--spaceM) 10px;
     font-size: calc((14 / 16) * 1rem);
+  }
+}
+
+@media (max-height: 800px) {
+  .navLink {
+    padding: var(--spaceM) 7px;
   }
 }
 

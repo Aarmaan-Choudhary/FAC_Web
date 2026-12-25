@@ -60,7 +60,7 @@ const SocialMenu = () => {
         </li> */}
         <li style={{ '--i': 5, '--clr': '#5de4c7' }}>
           <a
-            href="https://www.linkedin.com/company/finance-and-analytics-club/mycompany/"
+            href="https://www.linkedin.com/company/finance-and-analytics-club/"
             target="_blank"
             rel="noopener noreferrer"
           >

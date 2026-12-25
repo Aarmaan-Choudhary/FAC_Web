@@ -106,11 +106,6 @@ export const Projects = () => (
               </li>
             ))}
           </ul>
-          <div className={styles.earlierActions}>
-            <Button iconHoverShift iconEnd="arrowRight" href="/projects/smart-sparrow/">
-              See earlier projects
-            </Button>
-          </div>
         </ProjectSectionContent>
       </ProjectSection>
     </ProjectContainer>
