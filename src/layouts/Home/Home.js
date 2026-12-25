@@ -1,15 +1,3 @@
-import gamestackTexture2Large from 'assets/gamestack-list-large.jpg';
-import gamestackTexture2Placeholder from 'assets/gamestack-list-placeholder.jpg';
-import gamestackTexture2 from 'assets/gamestack-list.jpg';
-import gamestackTextureLarge from 'assets/gamestack-login-large.jpg';
-import gamestackTexturePlaceholder from 'assets/gamestack-login-placeholder.jpg';
-import gamestackTexture from 'assets/gamestack-login.jpg';
-import mobileTexture2Large from 'assets/mobile2.jpg';
-import mobileTexture2Placeholder from 'assets/mobile2.jpg';
-import mobileTexture2 from 'assets/mobile2.jpg';
-import mobileTextureLarge from 'assets/mobile.jpg';
-import mobileTexturePlaceholder from 'assets/mobile.jpg';
-import mobileTexture from 'assets/mobile.jpg';
 import sliceTextureLarge from 'assets/team_2026.jpg';
 import sliceTexturePlaceholder from 'assets/team_2026.jpg';
 import sliceTexture from 'assets/team_2026.jpg';
@@ -17,9 +5,11 @@ import quantForecastTexture from 'assets/QuantForecast.jpg';
 import researchTextureLarge from 'assets/research/fabl-laptop-large.jpg';
 import researchTexturePlaceholder from 'assets/research/fabl-laptop-placeholder.jpg';
 import researchTexture from 'assets/research/fabl-laptop.jpg';
-import sprTextureLarge from 'assets/spr-lesson-builder-dark-large.jpg';
-import sprTexturePlaceholder from 'assets/spr-lesson-builder-dark-placeholder.jpg';
-import sprTexture from 'assets/spr-lesson-builder-dark.jpg';
+import eventsTexture from 'assets/home_events.jpg';
+import phoneArticleOne from 'assets/phone_article_reits.jpg';
+import phoneArticleTwo from 'assets/phone_article_budget.jpg';
+import phoneProjectOne from 'assets/phone_project_options.jpg';
+import phoneProjectTwo from 'assets/phone_project_lob.jpg';
 import achievementTexture from 'assets/achievement_interiit_15.jpg';
 import { Footer } from 'components/Footer';
 import { Meta } from 'components/Meta';
@@ -115,16 +105,10 @@ export const Home = () => {
         buttonLink="/projects/"
         model={{
           type: 'phone',
-          alt: 'App login screen',
+          alt: 'Two projects from the club project archive',
           textures: [
-            {
-              srcSet: [gamestackTexture, gamestackTextureLarge],
-              placeholder: gamestackTexturePlaceholder,
-            },
-            {
-              srcSet: [gamestackTexture2, gamestackTexture2Large],
-              placeholder: gamestackTexture2Placeholder,
-            },
+            { srcSet: [phoneProjectOne, phoneProjectOne], placeholder: phoneProjectOne },
+            { srcSet: [phoneProjectTwo, phoneProjectTwo], placeholder: phoneProjectTwo },
           ],
         }}
       />
@@ -139,12 +123,9 @@ export const Home = () => {
         buttonLink="/articles/events"
         model={{
           type: 'laptop',
-          alt: 'Smart Sparrow lesson builder',
+          alt: 'Winners of the Convolve 4.0 Quant Track at IIT Kanpur',
           textures: [
-            {
-              srcSet: [sprTexture, sprTextureLarge],
-              placeholder: sprTexturePlaceholder,
-            },
+            { srcSet: [eventsTexture, eventsTexture], placeholder: eventsTexture },
           ],
         }}
       />
@@ -160,16 +141,10 @@ export const Home = () => {
         buttonLink="/articles"
         model={{
           type: 'phone',
-          alt: 'App login screen',
+          alt: 'Two articles from the club website',
           textures: [
-            {
-              srcSet: [mobileTexture, mobileTextureLarge],
-              placeholder: mobileTexturePlaceholder,
-            },
-            {
-              srcSet: [mobileTexture2, mobileTexture2Large],
-              placeholder: mobileTexture2Placeholder,
-            },
+            { srcSet: [phoneArticleOne, phoneArticleOne], placeholder: phoneArticleOne },
+            { srcSet: [phoneArticleTwo, phoneArticleTwo], placeholder: phoneArticleTwo },
           ],
         }}
       />
